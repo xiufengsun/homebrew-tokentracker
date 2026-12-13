@@ -1,8 +1,8 @@
 class Tokentracker < Formula
   desc "Token usage tracker for AI agent CLIs (Claude Code, Codex, Cursor, Gemini, etc.)"
   homepage "https://github.com/xiufengsun/TokenTracker"
-  url "https://registry.npmjs.org/tokentracker-cli/-/tokentracker-cli-1.5.49.tgz"
-  sha256 "07de0de5cdf59ff88da2412683469d177b1d279d75724d2fa4888a7494702e12"
+  url "https://registry.npmjs.org/tokentracker-cli/-/tokentracker-cli-1.5.50.tgz"
+  sha256 "ffb23ada35504e2c70e3af70960dcea41b1507adfef7a3ca8bda7f6f5456255d"
   license "MIT"
 
   livecheck do
