@@ -12,15 +12,18 @@ cask "tokentracker" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :monterey
 
   app "TokenTracker.app"
 
+  uninstall quit: "com.tokentracker.bar"
+
   zap trash: [
+    "~/.tokentracker",
     "~/Library/Application Support/TokenTrackerBar",
     "~/Library/Caches/me.rynn.TokenTrackerBar",
     "~/Library/Preferences/me.rynn.TokenTrackerBar.plist",
     "~/Library/Saved Application State/me.rynn.TokenTrackerBar.savedState",
-    "~/.tokentracker",
   ]
 end
