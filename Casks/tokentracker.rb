@@ -1,6 +1,6 @@
 cask "tokentracker" do
-  version "1.5.71"
-  sha256 "60f4066334378b5b271caeb2319744702a78d52ff977122ba6cdc864cdf22499"
+  version "1.5.72"
+  sha256 "23a649a1ffebf08348176d9a5b2eb1b24f11bb39bb342a3fe1e395bf8c5a3ec2"
 
   url "https://github.com/xiufengsun/TokenTracker/releases/download/v#{version}/TokenTrackerBar.dmg"
   name "TokenTracker"
